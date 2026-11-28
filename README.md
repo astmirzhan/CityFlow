@@ -32,6 +32,10 @@ Everything (places, route maths, history) lives on the phone: the manifest does 
 | **Mood** | Indoor, Outdoor or Any |
 | **Start** | Your GPS position (optional) or the first stop |
 
+## 📸 Screenshots
+
+<img src="docs/readme/screens.png" alt="City selection, time and interests, the built route, offline city guide" width="100%" />
+
 ## ✨ Features
 
 - **🏙️ City onboarding**: pick a country and city on first launch; the choice is remembered.
